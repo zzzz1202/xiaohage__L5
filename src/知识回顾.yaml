@@ -1,0 +1,158 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 知识回顾
+  
+  脚标: true
+  
+  内容:
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###Part1 面试的3大本质
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/5DY5aWYbiAHdMJMnz8wCn.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 任何面试问题，其实都离开不这3大本质问题👇             
+            对齐: 居左
+        - 换行:            
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/IZYCoSLmEpbNES-OGmleN.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 所以你在面试的时候就要先思考：**面试官想考察的，到底是哪个问题？**然后再去回答。  
+            对齐: 居左
+        - 换行:   
+
+        - 文本:
+            内容: 另外，你也要学会摆正面试的心态，克服面试的紧张情绪。
+  
+            对齐: 居左
+        - 换行:   
+          
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/kHOyvH2wW2LiC027dcQER.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+              ###Part2 面试的基本流程
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/UIitADzftAhdWt59xRTKt.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 一般公司的面试会分为三轮，分别是**一面，二面和三面**。每一轮的面试官和面试问题的侧重点都各不相同。
+            对齐: 居左
+        - 换行:     
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/PB-z0THXa-gooevqGI9UO.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/QPR98QgL8UBb_dPhEvnij.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+      
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/25j9JFMST7At3WuQE9Zve.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/pdw-ttoq4ikJ53UzWR0HM.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+        - 文本:
+            内容: 只有当你知道了每一轮面试的**考察重点**，你才能有针对性地按面试的进度进行准备。
+            对齐: 居左
+        - 换行:   
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###Part3 2种常见面试形式
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/bMnmx8Zvz4fbZLNHutRd8.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              ####1）压力面试
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/6o9TVJ1KKmIWWa9P_WhIg.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/M69kjsgWSgCVks0R-iPVj.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              ####2）行为面试
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/qGjoCdWhC--AdPumC4SkG.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+        - 文本:
+            内容: 对于行为面试，你可以用STAR法则来具体描述过往的工作经历，将在下节课重点学习。
+            对齐: 居左
+        - 换行:   
