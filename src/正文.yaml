@@ -244,10 +244,6 @@ $schema: Dialog
         选项:
           - 什么意思呢？
 
-    - 发言:
-        谁: 我
-        说:
-        - 如果我面试的时候确实很紧张怎么办？
 
     - 旁白: 请点击下方视频，观看具体讲解👇
     - 视频:
@@ -306,6 +302,10 @@ $schema: Dialog
 
     - 图片:
         地址: https://static.cleword.cn/uploads/89ffb262/JTOTrzba3XBhqKsjJsAi2.JPG
+
+    - 单选:
+        选项:
+          - 有哪些区别呢？
 
     - 发言:
         谁: 小哈哥
