@@ -203,7 +203,9 @@ $schema: Dialog
         地址: https://static.cleword.cn/uploads/89ffb262/wFVyoLj-Ku7iBeysTMcyl.JPG
         
 
-
+    - 单选:
+        选项:
+        - 保存好啦！
 
         
     - 大纲:
